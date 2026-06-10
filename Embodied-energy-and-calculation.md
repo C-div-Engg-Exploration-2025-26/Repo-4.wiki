@@ -45,4 +45,7 @@ Embodied Energy = 28.20 MJ
 
 ### Conclusion
 
-The prototype requires approximately *28.20 MJ* of embodied energy for the acrylic material used in its construction. This value represents the energy consumed during the extraction, processing, and manufacturing of the material.
+The prototype requires approximately *28.20 MJ* of embodied energy for the acrylic material used in its construction. This value represents the energy consumed during the extraction, processing, and manufacturing of the material.![alt](url)
+<img width="1600" height="1148" alt="WhatsApp Image 2026-06-11 at 12 36 40 AM" src="https://github.com/user-attachments/assets/df606a3c-a76e-4a33-8f5d-4dd7f38026b3" />
+![alt](url)
+<img width="1599" height="899" alt="WhatsApp Image 2026-06-11 at 12 34 05 AM" src="https://github.com/user-attachments/assets/f4a532c4-2a18-4bc3-ace6-10ac99d18ca7" />
